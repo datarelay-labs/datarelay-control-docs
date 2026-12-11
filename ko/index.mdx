@@ -3,9 +3,11 @@ title: "DataRelay Control"
 description: "기업 데이터를 수집하고 Route별로 처리·보호한 뒤 여러 목적지로 전달하는 DataRelay Control 문서입니다."
 ---
 
-<div className="dr-hero-kicker">DATARELAY · ENTERPRISE DATA CONTROL</div>
+<div className="dr-hero-kicker">DATARELAY CONTROL / 데이터 계층</div>
 
 # DataRelay Control
+
+**수집부터 전달까지 데이터 흐름을 제어하세요.**
 
 DataRelay Control은 [`datarelay-labs/datarelay-control`](https://github.com/datarelay-labs/datarelay-control)에 구현된 Source Available **기업용 데이터 제어 게이트웨이**입니다.
 
@@ -21,6 +23,7 @@ DataRelay Control은 [`datarelay-labs/datarelay-control`](https://github.com/dat
 <div className="dr-family-strip" aria-label="DataRelay 제품군">
   <a href="https://datarelay.run/ko">DataRelay</a>
   <a href="https://link.datarelay.run/ko">Link</a>
+  <a href="https://reach.datarelay.run/ko">Reach</a>
   <span className="dr-family-current">Control</span>
   <a href="https://grant.datarelay.run/ko">Grant</a>
   <a href="https://engineering.datarelay.run/ko">Engineering</a>
@@ -31,6 +34,31 @@ DataRelay Control은 [`datarelay-labs/datarelay-control`](https://github.com/dat
 <Note>
 현재 제품 저장소의 README와 CHANGELOG는 릴리스 계열을 **GA v1.0.2**로 표시합니다. 변경 불가능한 Git tag로 확인되는 상태는 [릴리스 상태](/ko/reference/release-status)에서 별도로 구분합니다. 개발 문서는 `main-v2` 소스를 기준으로 하되 개발 브랜치에만 있는 기능과 릴리스에서 검증된 기능을 구분합니다.
 </Note>
+
+<img src="/images/portfolio/control-workflow-ko.svg" alt="One Stream → Many Routes → Many Destinations" width="1000" height="345" />
+
+## DataRelay 포트폴리오 — 네 가지 계층
+
+네 가지 책임 영역을 담당하는 독립 제품군입니다. 각 제품은 자체 런타임, 문서, 출시 및 라이선스 정책을 유지합니다.
+
+<img src="/images/portfolio/four-layers-ko.svg" alt="Link: 네트워크 및 시스템, Reach: 애플리케이션, Control: 데이터, Grant: 휴먼 계층" width="1000" height="610" />
+
+계층은 제품의 책임을 설명하는 마케팅 모델이며 기술적 종속 구조나 구현된 통합을 뜻하지 않습니다.
+
+<CardGroup cols={2}>
+  <Card title="DataRelay Link — Connect" icon="network-wired" href="https://link.datarelay.run/ko">
+    **네트워크 및 시스템 계층**. 구성된 서비스 연결, 외부 접근 통제 및 명시적으로 허용된 호스트 작업을 지원합니다.
+  </Card>
+  <Card title="DataRelay Reach — Interact" icon="globe" href="https://reach.datarelay.run/ko">
+    **애플리케이션 계층**. 승인된 웹 애플리케이션 관찰 및 원본 증적 수집. RDP 인수 및 선택적 Native API는 개발·검증 단계입니다. 개발 프리뷰.
+  </Card>
+  <Card title="DataRelay Control — Control" icon="database" href="https://control.datarelay.run/ko">
+    **데이터 계층 · 현재 제품**. 한 번 수집하고 Route별 변환·보호·정책을 적용하여 하나 또는 여러 목적지에 전달합니다.
+  </Card>
+  <Card title="DataRelay Grant — Decide" icon="user-check" href="https://grant.datarelay.run/ko">
+    **휴먼 계층**. 작업 실행 전 명시적인 사람의 결정을 요청합니다. 출시 준비 중이며 연동은 계획 단계입니다.
+  </Card>
+</CardGroup>
 
 ## 핵심 모델
 

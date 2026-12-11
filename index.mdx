@@ -3,9 +3,11 @@ title: "DataRelay Control"
 description: "Collect enterprise data, process it per route, apply protection and policy, and deliver it to one or more destinations."
 ---
 
-<div className="dr-hero-kicker">DATARELAY · ENTERPRISE DATA CONTROL</div>
+<div className="dr-hero-kicker">DATARELAY CONTROL / DATA LAYER</div>
 
 # DataRelay Control
+
+**Control data from collection to delivery.**
 
 DataRelay Control is a source-available **Enterprise Data Control Gateway** implemented in [`datarelay-labs/datarelay-control`](https://github.com/datarelay-labs/datarelay-control).
 
@@ -21,6 +23,7 @@ See [hands-on use cases](/use-cases/index) to implement 14 practical workflows w
 <div className="dr-family-strip" aria-label="DataRelay product family">
   <a href="https://datarelay.run/">DataRelay</a>
   <a href="https://link.datarelay.run/">Link</a>
+  <a href="https://reach.datarelay.run/">Reach</a>
   <span className="dr-family-current">Control</span>
   <a href="https://grant.datarelay.run/">Grant</a>
   <a href="https://engineering.datarelay.run/">Engineering</a>
@@ -31,6 +34,31 @@ See [hands-on use cases](/use-cases/index) to implement 14 practical workflows w
 <Note>
 The product repository identifies the release line as **GA v1.0.2** in its README and changelog. [Release Status](/reference/release-status) separately shows what is backed by an immutable Git tag. Development documentation follows `main-v2` and clearly marks behavior that has not yet been proven in a release.
 </Note>
+
+<img src="/images/portfolio/control-workflow-en.svg" alt="One Stream → Many Routes → Many Destinations" width="1000" height="345" />
+
+## DataRelay portfolio — four layers
+
+Four independent products address four complementary responsibilities. Each maintains its own runtime, documentation, release and licensing policy.
+
+<img src="/images/portfolio/four-layers-en.svg" alt="Link: network and system; Reach: application; Control: data; Grant: human layer" width="1000" height="610" />
+
+The layers describe product responsibilities, not technical dependencies or implemented integrations.
+
+<CardGroup cols={2}>
+  <Card title="DataRelay Link — Connect" icon="network-wired" href="https://link.datarelay.run/">
+    **Network & System Layer**. Connect configured services, control outbound access and grant AI specific host operations.
+  </Card>
+  <Card title="DataRelay Reach — Interact" icon="globe" href="https://reach.datarelay.run/">
+    **Application Layer**. Observe authorized web applications and collect original evidence. RDP qualification and optional native APIs remain development tracks. Development preview.
+  </Card>
+  <Card title="DataRelay Control — Control" icon="database" href="https://control.datarelay.run/">
+    **Data Layer · You are here**. Collect once, apply route-specific transformation, protection and policy, then deliver to one or many destinations.
+  </Card>
+  <Card title="DataRelay Grant — Decide" icon="user-check" href="https://grant.datarelay.run/">
+    **Human Layer**. Request an explicit human decision before an operation continues. Coming soon; integrations are planned, not shipped.
+  </Card>
+</CardGroup>
 
 ## What it solves
 
